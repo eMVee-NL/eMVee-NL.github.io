@@ -3,7 +3,7 @@ title: Write-up Judiciary on HackMyVM
 author: eMVee
 date: 2026-11-26 00:00:00 +0800
 categories: [CTF, HackMyVM]
-tags: [HackMyVM, Linux, OSCP, brute force, custom wordlist, SQLi, SUID, tree]
+tags: [HackMyVM, Linux, OSCP, brute force, custom wordlist, SQLi, SQLmap, SUID, tree]
 render_with_liquid: false
 ---
 
