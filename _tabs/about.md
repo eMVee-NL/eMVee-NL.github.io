@@ -14,7 +14,7 @@ One of my favorite ways to learn is by designing and building vulnerable machine
 | :--- | :--- | :--- |
 | SELECT-IVELOGISTICS | [hackmyvm.eu](https://downloads.hackmyvm.eu/select-ivelogistics.zip) | Coming soon |
 | Secret Santa | [hackmyvm.eu](https://downloads.hackmyvm.eu/secretsanta.zip) | Coming soon |
-| Judiciary | [hackmyvm.eu](https://downloads.hackmyvm.eu/judiciary.zip) | Coming soon |
+| Judiciary | [hackmyvm.eu](https://downloads.hackmyvm.eu/judiciary.zip) | 2026 |
 | MadLabs | [hackmyvm.eu](https://downloads.hackmyvm.eu/madlabs.zip) | 2026|
 | SIESTE | [hackmyvm.eu](https://downloads.hackmyvm.eu/sieste.zip) | 2026|
 | BITB | [hackmyvm.eu](https://downloads.hackmyvm.eu/bitb.zip) | 2026 |
